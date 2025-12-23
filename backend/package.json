@@ -1,0 +1,27 @@
+{
+  "name": "food-not-waste-backend",
+  "version": "1.0.0",
+  "description": "Food Not Waste - Express.js Backend Server",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "food",
+    "waste",
+    "mern",
+    "express"
+  ],
+  "author": "Food Not Waste Team",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {}
+}
